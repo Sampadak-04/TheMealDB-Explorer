@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+
+@import "tailwindcss";
+@theme {
+  --color-primary: #471396;
+  --color-primary-light: #FFCC00;
+
+  --color-secondary: #090040;
+  --color-secondary-light: #B13BFF;
+
+  --font-nunito-sans: Nunito, sans-serif;
+}
+
+body, html {
+  background-color: var(--color-secondary-light);
+  margin-top: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-nunito-sans);
+}
+
+.navbar{
+  @apply w-full flex items-center justify-between p-4 mt-0 fixed left-0 top-0 z-50;
+  background-color: var(--color-primary);
+}
+
+.header-title{
+  @apply md:text-3xl text-2xl font-bold ml-4;
+  color: var(--color-primary-light);
+}
+
+.header-home{
+  @apply md:text-5xl text-2xl font-bold mr-4 flex pt-28 md:pt-28;
+  color: var(--color-primary-light);
+}
+.header-home:hover{
+  color: var(--color-primary-light);
+  transition: color 0.3s ease-in-out;
+}
+
+.header-text{
+  @apply md:text-4xl text-2xl font-bold mr-4 flex flex-col pt-10 md:pt-14 text-left;
+  color: var(--color-primary);
+}
+
+.search-bar{
+  @apply flex-6 px-4 py-3 mt-6 rounded-l-lg focus:outline-none border-2 border-primary text-secondary focus:ring-primary;
+}
+.search-button{
+  @apply bg-secondary text-primary-light px-4 py-3 mt-6 rounded-r-lg font-semibold hover:bg-primary-light hover:text-primary transition-colors duration-300;
+}

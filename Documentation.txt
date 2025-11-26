@@ -1,0 +1,30 @@
+#project folders
+1. backend
+	commands used to create backend and install dependencies:
+	cd backend/
+	npm init -y
+	npm install express axios node-cache cors
+	npm install nodemon (it is optional)
+
+
+
+2. frontend (using vite)
+	commands used to create frontend(react) and install dependencies:
+	cd frontend/
+	npm create vite@latest 
+		-> React, JavaScript + React Compiler, rolldown-vite = No
+	
+	npm install axios react-router-dom
+	//for tailwind css
+	npm install tailwindcss @tailwindcss/vite
+
+npm version: 10.9.2
+node version: v22.14.0
+all dependencies in package.json file
+
+to run
+backend: 
+	node server.js or nodemon server.js
+frontend:
+	npm run dev
+	
